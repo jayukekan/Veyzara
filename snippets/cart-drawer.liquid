@@ -1045,7 +1045,7 @@
           <button
             type="submit"
             id="CartDrawer-Checkout"
-            class="cart__checkout-button button shopifycheckoutbtn"
+            class="cart__checkout-button button"
             name="checkout"
             form="CartDrawer-Form"
             {% if cart == empty %}
@@ -1054,7 +1054,6 @@
           >
             {{ settings.riyan_cart_checkout_label | default: 'Secure Checkout' | escape }}
           </button>
-          {% render 'gokwik-checkout' %}
         </div>
       </div>
     </div>

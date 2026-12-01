@@ -108,7 +108,7 @@
                 <button
                   type="submit"
                   id="checkout"
-                  class="cart__checkout-button button shopifycheckoutbtn"
+                  class="cart__checkout-button button"
                   name="checkout"
                   {% if cart == empty %}
                     disabled
@@ -117,7 +117,6 @@
                 >
                   {{ 'sections.cart.checkout' | t }}
                 </button>
-                {% render 'gokwik-checkout' %}
               </div>
 
               {%- if additional_checkout_buttons -%}
